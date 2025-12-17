@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Premiação CBDS</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #0b2e5c;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    header img {
+      max-width: 120px;
+      margin-bottom: 10px;
+    }
+    main {
+      max-width: 900px;
+      margin: 30px auto;
+      background: #fff;
+      padding: 25px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    h2 {
+      border-bottom: 2px solid #0b2e5c;
+      padding-bottom: 5px;
+      color: #0b2e5c;
+    }
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+    select, input {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+    }
+    .total {
+      margin-top: 10px;
+      font-weight: bold;
+      color: #333;
+    }
+    button {
+      margin-top: 25px;
+      background: #0b2e5c;
+      color: #fff;
+      border: none;
+      padding: 12px 20px;
+      font-size: 16px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #09305f;
+    }
+    footer {
+      text-align: center;
+      margin: 20px 0;
+      color: #666;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="https://site.fmds.org.br/wp-content/uploads/2023/02/cbds.png" alt="CBDS" />
+  <h1>Confederação Brasileira de Desportos de Surdos (CBDS)</h1>
+  <p>Formulário de Premiação – Medalhas e Troféus</p>
+</header>
+
+<main>
+  <form action="mailto:gabriel.lelis@cbds.org.br" method="post" enctype="text/plain">
+
+    <h2>Evento</h2>
+    <label for="evento">Selecione o campeonato</label>
+    <select id="evento" name="Evento">
+      <option>Campeonato Brasileiro de Badminton 2026</option>
+      <option>Copa Sul de Xadrez 2026</option>
+      <option>Copa Sul de Tênis de Mesa 2026</option>
+      <option>Copa Sul de Futsal 2026</option>
+      <option>Copa Sul de Vôlei de Praia 2026</option>
+      <option>Copa Sul de Basquete 3x3 2026</option>
+      <option>Campeonato Brasileiro de Boliche Duplas 2026</option>
+      <option>Circuito Nacional de Vôlei de Praia – 1ª Etapa 2026</option>
+      <option>Campeonato Brasileiro de Basquete 2026</option>
+      <option>Campeonato Brasileiro de Orientação – Percurso Floresta 2026</option>
+      <option>Campeonato Brasileiro de Orientação – Percurso Sprint 2026</option>
+      <option>Campeonato Panamericano de Futsal de Surdos 2026</option>
+      <option>Copa Nordeste de Futsal 2026</option>
+      <option>Campeonato Brasileiro de Futsal +40 Master e Sub-21 Masc 2026</option>
+      <option>Campeonato Brasileiro de Futsal 2026</option>
+      <option>Circuito Nacional de Badminton – 2ª Etapa 2026</option>
+      <option>Campeonato Mundial de Futsal Sub-21 2026</option>
+      <option>Campeonato Brasileiro de Tênis de Mesa 2026</option>
+      <option>Campeonato Brasileiro de Xadrez 2026</option>
+      <option>Copa Brasil de Vôlei 2026</option>
+      <option>Campeonato Brasileiro de Natação 2026</option>
+      <option>Campeonato Brasileiro de Boliche Individual 2026</option>
+      <option>Campeonato Mundial de Tênis por Equipe 2026</option>
+      <option>Jogos Pan-Americanos para Jovens Surdos 2026</option>
+      <option>Campeonato Brasileiro de Vôlei 2026</option>
+      <option>Campeonato Brasileiro de Judô, Karatê e Taekwondo 2026</option>
+      <option>Copa Brasil de Futsal 2026</option>
+      <option>Campeonato Nacional de Ciclismo de Estrada 2026</option>
+      <option>Campeonato Brasileiro de Mountain Bike 2026</option>
+      <option>Campeonato Brasileiro de Atletismo 2026</option>
+      <option>Campeonato Mundial de Basquete 3x3 2026</option>
+      <option>Campeonato Pan-Americano de Badminton 2026</option>
+      <option>Campeonato Brasileiro de Boliche Trios 2026</option>
+      <option>Copa Brasil de Basquete 2026</option>
+      <option>Campeonato Pan-Americano de Futebol 2026</option>
+      <option>Campeonato Brasileiro de Handebol 2026</option>
+      <option>Campeonato Brasileiro de Futebol 2026</option>
+      <option>Campeonato Pan-Americano de Boliche 2026</option>
+      <option>Circuito Nacional de Vôlei de Praia – 2ª Etapa 2026</option>
+    </select>
+
+    <h2>Medalhas</h2>
+    <div class="grid">
+      <div>
+        <label>Ouro</label>
+        <input type="number" name="Medalha Ouro" min="0" />
+      </div>
+      <div>
+        <label>Prata</label>
+        <input type="number" name="Medalha Prata" min="0" />
+      </div>
+      <div>
+        <label>Bronze</label>
+        <input type="number" name="Medalha Bronze" min="0" />
+      </div>
+    </div>
+    <p class="total">Total de medalhas: preenchimento manual</p>
+
+    <h2>Troféus</h2>
+    <div class="grid">
+      <div><label>Campeão</label><input type="number" name="Campeão" min="0" /></div>
+      <div><label>Vice</label><input type="number" name="Vice" min="0" /></div>
+      <div><label>3º Lugar</label><input type="number" name="Terceiro Lugar" min="0" /></div>
+      <div><label>Melhor Jogador</label><input type="number" name="Melhor Jogador" min="0" /></div>
+      <div><label>Melhor Goleiro</label><input type="number" name="Melhor Goleiro" min="0" /></div>
+      <div><label>Melhor Artilheiro</label><input type="number" name="Melhor Artilheiro" min="0" /></div>
+    </div>
+    <p class="total">Total de troféus: preenchimento manual</p>
+
+    <button type="submit">Enviar formulário</button>
+  </form>
+</main>
+
+<footer>
+  © 2026 – CBDS | Desenvolvido para GitHub Pages
+</footer>
+
+</body>
+</html>
